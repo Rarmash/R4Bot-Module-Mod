@@ -1,0 +1,16 @@
+﻿{
+  "id": "mod",
+  "name": "Mod",
+  "version": "1.0.0",
+  "entrypoint": "cog",
+  "description": "Moderation commands module for R4Bot.",
+  "author": "Rarmash",
+  "min_core_version": "2.0",
+  "required_settings": [
+    "accent_color",
+    "mod_role_id"
+  ],
+  "required_services": [
+    "config"
+  ]
+}
